@@ -9,9 +9,6 @@
   <a href="https://www.youtube.com/@vexnen" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo" />
   </a>
-  <a href="https://x.com/uNoldee" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo" />
-  </a>
 </div>
 
 <br />
@@ -27,9 +24,9 @@
 
 ### 👩‍💻 About Me
 
-- 🔭 I'm currently working on **[rnpkill](https://github.com/noldee/rnpkill-rs)**
+- 🔭 I'm currently working on **[unichat](https://unichat-peach.vercel.app/)**
 - 🌱 I'm currently learning **Spring boot**
-- 👨‍💻 See my portfolio at **[vex-dev.vercel.app](https://vex-dev.vercel.app/)**
+- 👨‍💻 See my portfolio at **[noldee](https://noldee.vercel.app/)**
 - 📫 How to reach me: **socamezareswalter@gmail.com**
 
 ---
